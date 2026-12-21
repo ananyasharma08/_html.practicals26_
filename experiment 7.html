@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        /* block - full width header */
+        .header {
+            display: block;
+            background-color: #d3d3d3;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        .header span {
+            color: red;
+        }
+
+        .nav {
+            margin-top: 15px;
+        }
+
+        /* inline-block - horizontal menu */
+        .nav a {
+            display: inline-block;
+            background-color: #add8e6;
+            color: blue;
+            padding: 5px 10px;
+            margin-right: 5px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* float - side by side */
+        .menu2 {
+            margin-top: 10px;
+        }
+
+        .menu2 a {
+            float: left;
+            display: block;
+            background-color: #90ee90;
+            color: green;
+            padding: 5px 10px;
+            margin-right: 5px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* clear - float ke baad overlap rokne ke liye */
+        .clear {
+            clear: both;
+        }
+
+        /* inline example */
+        .inline-text {
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        My <span class="inline-text">Website</span> Navigation
+    </div>
+
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="menu2">
+        <a href="#">Dashboard</a>
+        <a href="#">Profile</a>
+        <a href="#">Messages</a>
+        <a href="#">Logout</a>
+    </div>
+
+    <div class="clear"></div>
+
+</body>
+</html>
