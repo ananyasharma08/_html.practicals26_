@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+        }
+
+        /* Navbar - Flexbox */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1a1a1a;
+            color: white;
+            padding: 0.8rem 2%;
+            width: 100%;
+            flex-wrap: wrap;
+            position: relative;
+        }
+
+        .logo {
+            font-size: 1.1rem;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: row;
+            gap: 1.5rem;
+        }
+
+        .links a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.8rem;
+            display: inline-block;
+        }
+
+        .actions {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .actions a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        /* Hamburger - desktop pe hidden */
+        #menu-toggle {
+            display: none;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .content {
+            padding: 0.5rem;
+        }
+
+        .content h3 {
+            font-size: 1rem;
+        }
+
+        .content p {
+            font-size: 0.8rem;
+        }
+
+        /* Mobile View - Media Query */
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+
+            .links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background-color: #333;
+                text-align: center;
+                padding: 1rem 0;
+                order: 3;
+            }
+
+            .links a {
+                display: block;
+                padding: 0.6rem;
+                font-size: 1rem;
+            }
+
+            /* Checkbox Hack - click pe menu khulega */
+            #menu-toggle:checked ~ .links {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ShopEase</div>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">☰</label>
+
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="actions">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <div class="content">
+        <h3>Welcome to ShopEase!</h3>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </div>
+
+</body>
+</html>
