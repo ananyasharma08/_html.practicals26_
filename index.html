@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found Hub</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fc;
+            color: #24344d;
+        }
+
+        header {
+            background: #17365d;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #244d78;
+            text-align: center;
+            padding: 16px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #f7dca5;
+        }
+
+        section {
+            padding: 30px 15px;
+            scroll-margin-top: 10px;
+        }
+
+        h2 {
+            color: #17365d;
+            text-align: center;
+        }
+
+        .welcome {
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        .items-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .item {
+            background: white;
+            width: 280px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+            text-align: center;
+        }
+
+        .item h3 {
+            color: #244d78;
+        }
+
+        .item-image {
+            width: 180px;
+            height: 150px;
+            object-fit: contain;
+            display: block;
+            margin: 10px auto;
+            border-radius: 10px;
+        }
+
+        form {
+            background: white;
+            max-width: 450px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 7px;
+            border: 1px solid #bdcce0;
+            border-radius: 6px;
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            width: 100%;
+            background: #244d78;
+            color: white;
+            border: none;
+            padding: 12px;
+            margin-top: 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #17365d;
+        }
+
+        .contact-box {
+            background: white;
+            max-width: 550px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        footer {
+            background: #17365d;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 25px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: block;
+            }
+
+            .item {
+                width: 90%;
+            }
+
+            form {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Lost & Found Hub</h1>
+        <p>Helping lost belongings find their way home!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#lost">Lost Items</a>
+        <a href="#found">Found Items</a>
+        <a href="#report">Report Item</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home" class="welcome">
+            <h2>Welcome to Campus Lost & Found Hub</h2>
+            <p>Lost something on campus? Found something that belongs to someone else?</p>
+            <p>We are here to help you reconnect with your belongings.</p>
+        </section>
+
+        <section id="lost">
+            <h2>Lost Items</h2>
+
+            <div class="items-container">
+
+                <div class="item">
+                    <img src="images/water%20bottle.jpeg"
+                         alt="Blue Water Bottle"
+                         class="item-image">
+                    <h3>Lost Water Bottle</h3>
+                    <p><b>Colour:</b> Blue</p>
+                    <p><b>Location:</b> College Library</p>
+                </div>
+
+                <div class="item">
+                    <img src="images/notebook.jpeg"
+                         alt="Black Notebook"
+                         class="item-image">
+                    <h3>Lost Notebook</h3>
+                    <p><b>Colour:</b> Black</p>
+                    <p><b>Location:</b> Classroom</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="found">
+            <h2>Found Items</h2>
+
+            <div class="items-container">
+
+                <div class="item">
+                    <img src="images/id-card.jpeg.jpeg"
+                         alt="Sample ID Card"
+                         class="item-image">
+                    <h3>Found ID Card</h3>
+                    <p><b>Location:</b> College Canteen</p>
+                    <p><b>Status:</b> Found</p>
+                </div>
+
+                <div class="item">
+                    <img src="images/earbuds.jpeg.jpeg"
+                         alt="White Wireless Earbuds"
+                         class="item-image">
+                    <h3>Found Earphones</h3>
+                    <p><b>Colour:</b> White</p>
+                    <p><b>Location:</b> College Garden</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="report">
+            <h2>Report a Lost or Found Item</h2>
+
+            <form id="reportForm">
+
+                <label for="studentName">Student Name:</label>
+                <input type="text" id="studentName"
+                       placeholder="Enter your name" required>
+
+                <label for="itemName">Item Name:</label>
+                <input type="text" id="itemName"
+                       placeholder="Enter item name" required>
+
+                <label for="itemStatus">Item Status:</label>
+                <select id="itemStatus" required>
+                    <option value="">Select Status</option>
+                    <option>Lost</option>
+                    <option>Found</option>
+                </select>
+
+                <label for="location">Location:</label>
+                <input type="text" id="location"
+                       placeholder="Enter location" required>
+
+                <label for="description">Description:</label>
+                <textarea id="description" rows="4"
+                          placeholder="Enter item details"></textarea>
+
+                <button type="submit">Submit Report</button>
+                <p id="formMessage"></p>
+
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <div class="contact-box">
+                <p>For any help regarding lost and found items, contact us.</p>
+                <p><b>Email:</b> campushelp@gmail.com</p>
+                <p><b>Department:</b> College Lost & Found Department</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Campus Lost & Found Hub</p>
+        <p>Making campus life easier, one lost item at a time!</p>
+    </footer>
+<script type="module">
+    import { saveReport } from "./firebase.js";
+
+    const form = document.getElementById("reportForm");
+    const message = document.getElementById("formMessage");
+
+    form.addEventListener("submit", async function(event) {
+        event.preventDefault();
+
+        const report = {
+            studentName: document.getElementById("studentName").value,
+            itemName: document.getElementById("itemName").value,
+            status: document.getElementById("itemStatus").value,
+            location: document.getElementById("location").value,
+            description: document.getElementById("description").value
+        };
+
+        try {
+            message.textContent = "Submitting report...";
+
+            await saveReport(report);
+
+            message.textContent = "Report submitted successfully!";
+            form.reset();
+
+        } catch (error) {
+            console.error(error);
+            message.textContent = "Error submitting report. Please try again.";
+        }
+    });
+</script>
+</body>
+</html>
